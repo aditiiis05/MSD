@@ -1,0 +1,521 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Roboto", Arial, sans-serif;
+  background: #f4f7fb;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+
+/* =========================================
+   DASHBOARD
+========================================= */
+
+.dashboard {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(37, 99, 235, 0.08),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #f8fafc 0%,
+      #eef4ff 100%
+    );
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.dashboard-header {
+  margin-bottom: 32px;
+}
+
+.dashboard-title {
+  color: #172554 !important;
+  font-weight: 800 !important;
+  letter-spacing: -1px !important;
+}
+
+.dashboard-subtitle {
+  color: #64748b !important;
+  margin-top: 8px !important;
+}
+
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.summary-card {
+  height: 100%;
+  border-radius: 18px !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid #e2e8f0 !important;
+
+  box-shadow:
+    0 8px 25px rgba(15, 23, 42, 0.06) !important;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease !important;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(15, 23, 42, 0.11) !important;
+}
+
+.summary-label {
+  color: #64748b !important;
+
+  font-size: 14px !important;
+
+  font-weight: 600 !important;
+}
+
+.summary-number {
+  margin-top: 8px !important;
+
+  font-size: 30px !important;
+
+  font-weight: 800 !important;
+
+  color: #172554 !important;
+}
+
+.summary-small {
+  margin-top: 5px !important;
+
+  color: #94a3b8 !important;
+
+  font-size: 13px !important;
+}
+
+
+/* =========================================
+   RESULT TABLE
+========================================= */
+
+.result-container {
+  margin-top: 30px;
+
+  border-radius: 18px !important;
+
+  overflow-x: auto;
+
+  border: 1px solid #e2e8f0 !important;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.07) !important;
+}
+
+
+/* =========================================
+   TABLE TITLE
+========================================= */
+
+.result-header {
+  padding: 24px;
+
+  background: #ffffff;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.result-title {
+  color: #172554 !important;
+
+  font-weight: 800 !important;
+}
+
+.result-description {
+  color: #64748b !important;
+
+  margin-top: 5px !important;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.table-header {
+  background: #172554 !important;
+}
+
+.table-header-cell {
+  color: #ffffff !important;
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  padding: 16px !important;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   TABLE ROWS
+========================================= */
+
+.result-row {
+  transition: background-color 0.2s ease;
+}
+
+.result-row:hover {
+  background-color: #f8fafc !important;
+}
+
+.result-cell {
+  padding: 17px 16px !important;
+
+  border-bottom:
+    1px solid #eef2f7 !important;
+}
+
+.subject-name {
+  color: #1e293b !important;
+
+  font-weight: 600 !important;
+
+  min-width: 250px;
+}
+
+
+/* =========================================
+   MARKS
+========================================= */
+
+.marks {
+  color: #172554;
+
+  font-size: 16px;
+
+  font-weight: 800;
+}
+
+.max-marks {
+  color: #94a3b8;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   GRADE COLORS
+========================================= */
+
+/* GREEN */
+
+.grade-green {
+  background-color: #dcfce7 !important;
+
+  color: #166534 !important;
+
+  border: 1px solid #86efac !important;
+}
+
+
+/* ORANGE */
+
+.grade-orange {
+  background-color: #ffedd5 !important;
+
+  color: #c2410c !important;
+
+  border: 1px solid #fdba74 !important;
+}
+
+
+/* YELLOW */
+
+.grade-yellow {
+  background-color: #fef9c3 !important;
+
+  color: #854d0e !important;
+
+  border: 1px solid #fde047 !important;
+}
+
+
+/* RED */
+
+.grade-red {
+  background-color: #fee2e2 !important;
+
+  color: #b91c1c !important;
+
+  border: 1px solid #fca5a5 !important;
+}
+
+
+/* =========================================
+   GRADE CHIP
+========================================= */
+
+.grade-chip {
+  min-width: 55px !important;
+
+  height: 34px !important;
+
+  font-size: 14px !important;
+
+  font-weight: 800 !important;
+}
+
+
+/* =========================================
+   PASS / FAIL
+========================================= */
+
+.pass-chip {
+  background-color: #dcfce7 !important;
+
+  color: #166534 !important;
+
+  border: 1px solid #86efac !important;
+
+  font-weight: 700 !important;
+}
+
+.fail-chip {
+  background-color: #fee2e2 !important;
+
+  color: #b91c1c !important;
+
+  border: 1px solid #fca5a5 !important;
+
+  font-weight: 700 !important;
+}
+
+
+/* =========================================
+   OVERALL RESULT
+========================================= */
+
+.overall-card {
+  margin-top: 30px;
+
+  border-radius: 18px !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid #e2e8f0 !important;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.07) !important;
+
+  border-left: 6px solid !important;
+}
+
+
+/* Overall border */
+
+.overall-card.grade-green {
+  border-left-color: #22c55e !important;
+}
+
+.overall-card.grade-orange {
+  border-left-color: #f97316 !important;
+}
+
+.overall-card.grade-yellow {
+  border-left-color: #eab308 !important;
+}
+
+.overall-card.grade-red {
+  border-left-color: #ef4444 !important;
+}
+
+
+/* Overall content */
+
+.overall-content {
+  padding: 28px !important;
+}
+
+.overall-title {
+  color: #64748b !important;
+
+  font-size: 14px !important;
+
+  font-weight: 700 !important;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.overall-percentage {
+  color: #172554 !important;
+
+  font-size: 42px !important;
+
+  font-weight: 800 !important;
+
+  margin: 6px 0 14px !important;
+}
+
+
+/* Overall grade */
+
+.overall-grade {
+  height: 38px !important;
+
+  padding: 0 15px !important;
+
+  font-size: 15px !important;
+
+  font-weight: 800 !important;
+}
+
+.overall-message {
+  color: #64748b !important;
+
+  margin-top: 15px !important;
+}
+
+
+/* =========================================
+   GRADING SYSTEM
+========================================= */
+
+.grading-card {
+  margin-top: 30px;
+
+  border-radius: 18px !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid #e2e8f0 !important;
+
+  box-shadow:
+    0 8px 28px rgba(15, 23, 42, 0.06) !important;
+}
+
+.grading-content {
+  padding: 28px !important;
+}
+
+.grading-title {
+  color: #172554 !important;
+
+  font-weight: 800 !important;
+
+  margin-bottom: 20px !important;
+}
+
+
+/* =========================================
+   GRADING BOXES
+========================================= */
+
+.grading-box {
+  min-height: 75px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 4px;
+
+  text-align: center;
+
+  transition: transform 0.2s ease;
+}
+
+.grading-box:hover {
+  transform: translateY(-3px);
+}
+
+.grading-box strong {
+  font-size: 18px;
+}
+
+.grading-box span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .dashboard-title {
+    font-size: 30px !important;
+  }
+
+  .dashboard-subtitle {
+    font-size: 14px !important;
+  }
+
+  .summary-number {
+    font-size: 27px !important;
+  }
+
+  .result-header {
+    padding: 20px;
+  }
+
+  .overall-percentage {
+    font-size: 36px !important;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .dashboard-title {
+    font-size: 26px !important;
+  }
+
+  .result-container {
+    border-radius: 12px !important;
+  }
+
+  .table-header-cell,
+  .result-cell {
+    padding: 12px !important;
+  }
+
+  .subject-name {
+    min-width: 220px;
+  }
+
+}
